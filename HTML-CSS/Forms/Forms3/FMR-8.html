@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booking form</title>
+  </head>
+  <body>
+
+     <form style="width: 650px; margin: auto">
+      <fieldset>
+        <legend>Booking Form</legend>
+   
+      <label>Enter First Name :</label>
+      <input type="text" />
+      <br /><br />
+
+      <label>Enter Last Name :</label>
+      <input type="text" />
+
+      <br /><br />
+
+      <label>DOB :</label>
+      <input type="date" />
+
+     <label>Enter Email :</label>
+      <input type="email" />
+
+      <label>Enter Password :</label>
+      <input type="password" placeholder="enter password"/>
+
+
+      <label>Phone Number :</label>
+      <input type="tel" />
+
+      <label>Alternative Number :</label>
+      <input type="tel" />
+
+      <br /><br />
+
+      <select name="Cinema">
+
+        <br /><br />
+
+        <option value="">Select cinema</option>
+        <option value="Manager">RRR</option>
+        <option value="Developer">KGF</option>
+        <option value="Designer">Bahubali-1</option>
+        <option value="Analyst">Bahubali-2</option>
+        
+      </select>
+
+      <select name="Select Shift">
+
+        <br /><br />
+
+        <option value="">Select Shift</option>
+        <option value="Morning">Morning</option>
+        <option value="Afternoon">Afternoon</option>
+        <option value="Evening">Evening</option>
+        <option value="Night">Night</option>
+        
+      </select>
+
+      <br /><br />
+
+      <select name="Select Shift">
+
+        <br /><br />
+
+        <option value="">Select number of tickets</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        
+      </select>
+
+      <br /><br />
+
+      <p>Select Gender</p>
+      
+      <br />
+      <input type="radio" name="gender" value="Male" />Male
+      <input type="radio" name="gender" value="Female" />Female
+
+      <p>How did you hear about our services?</p>
+      <input type="checkbox" name="referral" value="Friend" />Friend
+      <input type="checkbox" name="referral" value="Advertisement" />Advertisement
+      <input type="checkbox" name="referral" value="Social Media" />Social Media
+
+      <p>Overall Experience Rating:</p>
+      <input type="range" name="experience" min="1" max="10" />
+</fieldset>
+      <br /><br />
+      <input type="submit" value="Submit" />
+      <input type="reset" value="Reset" />
+
+      </fieldset>
+    </form>
+  </body>
+</html>

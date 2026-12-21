@@ -2,6 +2,7 @@ h1 {
 
     border: 2px solid orange;
     colour: green;
+    background-color: yellow;
     
 }
 
@@ -15,6 +16,10 @@ h3 {
 
     border: 2px solid orange;
     colour: green;
-    
+    background-color: beige;
+}
+
+p{
+   Color :Violet     
 }
 

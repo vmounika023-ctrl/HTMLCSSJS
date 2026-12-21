@@ -3,6 +3,8 @@ h1 {
     border: 2px solid orange;
     colour: green;
     background-color: yellow;
+    font-style: italic;
+    
     
 }
 
@@ -17,6 +19,7 @@ h3 {
     border: 2px solid orange;
     colour: green;
     background-color: beige;
+    font-style: italic;
 }
 
 p{

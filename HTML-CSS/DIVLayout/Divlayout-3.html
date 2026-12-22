@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #container {
+        border: 5px solid;
+      }
+
+      #headerSection {
+        border: 2px solid;
+        margin: 5px;
+        height: 200px;
+        text-align: center;
+        background-color: rgb(112, 35, 142);
+      }
+
+      .navSection {
+        border: 2px solid;
+        margin: 5px;
+        height: 200px;
+        text-align: center;
+        background-color: rgb(255, 81, 0);
+      }
+
+      #footer {
+        border: 2px solid;
+        margin: 5px;
+        height: 100px;
+        text-align: center;
+        background-color: blue;
+      }
+      li {
+        display: inline;
+        text-decoration: underline;
+        margin: 20px;
+        color: rgb(0, 255, 208);
+        cursor: pointer;
+      }
+      .midContainer {
+        border: 2px solid;
+        margin: 5px;
+        overflow: auto;
+        text-align: center;
+      }
+      div#article {
+        border: 1px solid;
+        width: 465px;
+        height: 100px;
+        margin: 5px;
+        float: left;
+      }
+      .aside {
+        border: 1px solid;
+        width: 485px;
+        float: right;
+        margin: 5px;
+        height: 100px;
+      }
+      img {
+        width: 960px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Divs Layout</h1>
+    <div id="container">
+      <div id="headerSection">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7CBJorho6YGePkRtqPY5gj9l2RwFyfdqGTNlddvpwwLiN5b6RyrkbjMJo&s=10"
+          height="200px"
+          alt=""
+        />
+      </div>
+      <div class="navSection">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li>Recents</li>
+          <li>Recommended today</li>
+          <li>Podcast</li>
+          <li>Top Mixes</li>
+        </ul>
+      </div>
+      <div class="midContainer">
+        <div id="article">Article</div>
+        <div class="aside">Aside</div>
+      </div>
+      <div id="footer">Contact Us</div>
+    </div>
+  </body>
+</html>

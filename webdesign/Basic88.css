@@ -1,0 +1,48 @@
+header {
+  background: #333333;
+  color: #c0bab6;
+}
+.headerChild {
+  width: 700px;
+  margin: auto;
+  overflow: auto;
+}
+.titleSection {
+  width: 300px;
+  float: left;
+}
+nav {
+  width: 350px;
+  float: right;
+}
+nav ul li {
+  display: inline;
+  margin-right: 10px;
+  text-decoration: underline;
+}
+p {
+  margin: 0;
+}
+h1 {
+  margin: 0;
+}
+
+#container.#Section1{
+  text-align:center;
+}
+
+.div1{
+  text-align: center;
+}
+
+#container.#Section2{
+  text-align:center;
+}
+
+.div2{
+  text-align:left;
+  margin: left 100px;;
+}
+
+
+

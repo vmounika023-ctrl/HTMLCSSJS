@@ -27,6 +27,10 @@ h1 {
   margin: 0;
 }
 
+#divs{
+  margin: 0;
+}
+
 #div1{
   display: block;
   width: 61%;
@@ -45,6 +49,7 @@ h1 {
 #Section2{
   text-align: center;
   float:center;
+   color:#979797 ;
 }
 
 .onethird{
@@ -54,17 +59,77 @@ h1 {
   width:30%;
 }
 
-#div3{
-  display: block;
-  width: 61%;
-  margin: 0 auto;
+#section3 img{
+  margin: 10px 0 0 0;
+  float:left;
+  height: 250px;
+  width: 900px;
 }
 
-#Section3{
-  text-align:Left;
-  float:center;
-  width:100%
+#section4{
+  display:block;
+  color:#979797 ;
+  width: 50%;
 }
+
+#div4 {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0 0 10px 0;
+  padding: 0;
+  background-color: #333333;
+}
+
+#footer {
+  width: 61%;
+  margin: 0 auto;
+  font-size: 12px;
+  line-height: 1.4em;
+  text-align: left;
+}
+.title {
+  margin: 5px 0 0 0;
+  padding: 0;
+  color: #ffffff;
+  background-color: #333333;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.one_quarter,
+.two_quarter,
+.three_quarter,
+.four_quarter {
+  margin: 0 5px 0 0;
+}
+.one_quarter {
+  width: 30%;
+}
+.two_quarter {
+  width: 470px;
+}
+.three_quarter {
+  width: 715px;
+}
+.four_quarter {
+  width: 960px;
+  margin-right: 0;
+  clear: both;
+}
+
+#footer section nav li {
+  margin: 0 0 5px 0;
+  padding: 0 0 5px 0;
+  border-bottom: 1px solid #555555;
+  
+}
+#footer section nav li.last {
+  margin: 0;
+}
+
+
 
 
 

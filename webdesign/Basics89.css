@@ -1,26 +1,33 @@
 
-     header {
-        background-color:#C0bab6;
-        Colour:White;
+  .header {
+        background: #232323;;
+        color: #c0bab6;
      }
-     .headerChild{
-        width:800px;
-        height: 100px;;
-        margin: auto;
-        overflow: auto;
+ 
+  .headerChild{  
+        width:100%;
+        height: 116px;
+        background: #232323;;
+        color: #c0bab6;
+        text-align: center;
      }
-     .titleSection {
+  .titleSection {
         Width:300px;
         float: left;
+        text-align:center;
      }
-     nav{
-        width: 350px;
+  nav{
+        width: 450px;
         float: right;
+
      }
-    nav ul li {
+  nav ul li {
         display:inline;
-        margin: right 20px;
+        margin-right:10px;
         text-decoration: underline;
+        text-align: center;
+        font-size: auto;
+        font-family: Georgia;
     }
    p{
     margin: 0;
@@ -55,6 +62,7 @@
   float: inline-start;
   margin: 0 25px 0 0;
   width:22%;
+  color: #979797;
  }
 
  #Section3{
@@ -68,24 +76,33 @@
   Width:30%;
  }
 
+#mididv{
+  width: 100%;
+}
+
+#div4{
+  width: 65%;
+}
   #Section4{
-  text-align: center;
-  float:left;
+  text-align: left;
 }
  .Three{
   display:block;
   float:left;
-  Width:20%;
-  margin: 0 0 30px 0;
+  Width:30%;
+  margin: 0 10px 0 0;
+  color:#979797;
  }
 
-.Four{
-  display:block;
-  float:right;
-  Width:20%;
-  margin: 0 0 30px 0;
- }
+#Section4 li{list-style-type: none;
+    flex-direction: column;
+  }
+  
 
+#rightcolumn{
+  width: 25%;
+  float: right;
+}
 
 
 

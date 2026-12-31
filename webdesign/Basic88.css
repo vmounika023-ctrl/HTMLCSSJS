@@ -1,24 +1,37 @@
 header {
   background: #333333;
   color: #c0bab6;
+  height: 100px;
+  margin:0;
+  padding: 20px 0 ;
+}
+.mainContainer{
+  margin: 0;
 }
 .headerChild {
-  width: 700px;
+  width: 61%;
   margin: auto;
   overflow: auto;
 }
 .titleSection {
   width: 300px;
   float: left;
+  padding: 15px 0 0 0;
 }
 nav {
-  width: 350px;
   float: right;
+  display: block;
+  margin:15px 0 0 0;
+  padding: 8px 0;
+  color: #c0bab6;
+  background-color: #232323;
+
 }
+
 nav ul li {
   display: inline;
   margin-right: 10px;
-  text-decoration: underline;
+  text-decoration:none;
 }
 p {
   margin: 0;
@@ -29,6 +42,11 @@ h1 {
 
 #divs{
   margin: 0;
+}
+.tag{
+  color: orange;
+  float: right;
+
 }
 
 #div1{
@@ -48,8 +66,7 @@ h1 {
 
 #Section2{
   text-align: center;
-  float:center;
-   color:#979797 ;
+  color:#979797 ;
 }
 
 .onethird{
@@ -57,6 +74,10 @@ h1 {
   float: left;
   margin: 0 50px 0 0;
   width:30%;
+}
+
+#section3{
+  margin: auto;
 }
 
 #section3 img{
@@ -70,6 +91,7 @@ h1 {
   display:block;
   color:#979797 ;
   width: 50%;
+  text-align: justify;
 }
 
 #div4 {
@@ -98,37 +120,65 @@ h1 {
   text-transform: uppercase;
 }
 
-.one_quarter,
-.two_quarter,
-.three_quarter,
-.four_quarter {
-  margin: 0 5px 0 0;
-}
+
 .one_quarter {
-  width: 30%;
-}
-.two_quarter {
-  width: 470px;
-}
-.three_quarter {
-  width: 715px;
-}
-.four_quarter {
-  width: 960px;
-  margin-right: 0;
-  clear: both;
+    width: 24%;
+    float: left;
+    margin-right: 10px;
 }
 
-#footer section nav li {
-  margin: 0 0 5px 0;
-  padding: 0 0 5px 0;
-  border-bottom: 1px solid #555555;
-  height: 400px;
-  
+.one_quarter ul {
+    list-style-type: none;
+    padding: 0;
 }
-#footer section nav li.last {
-  margin: 0;
+.one_quarter ul li {
+    line-height: 2em;
+    border-bottom: 1px solid #555555;
 }
+
+.one_quarter ul li a {
+    color: orange;
+    text-decoration: none;
+}
+
+.size{
+  font-size:13px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+#sectionsDiv {
+    width: 61%;
+    margin: auto;
+    overflow: auto;
+}
+
+
+#blackcolor{
+    background-color: #232323;
+    color:#989898;
+    display: block;
+}
+
+#div5{
+  width: 61%;
+  margin: 0 auto;
+  padding:25px;
+}
+
+#section5{
+text-align: center;
+}
+
+#floatleft{
+  float:left;
+
+}
+#floatright{
+  float:right;
+
+}
+
 
 
 

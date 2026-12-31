@@ -2,21 +2,30 @@ header {
   background: #333333;
   color: #c0bab6;
 }
+
 .headerChild {
-  width: 700px;
-  margin: auto;
-  overflow: auto;
+    width: 950px;
+    margin: auto;
+    overflow: auto;
+    height: 150px;
 }
 .titleSection {
-  width: 200px;
+  width: 250px;
   float: inline-start;
   align-items: center;
   align-content:center;
+  margin-top: 20px;
 }
 nav {
   width: 700px;
   float: left;
   height: auto;
+}
+
+nav ul {
+    margin-top: 80px;
+    font-size: 13px;
+    margin-left: 0;
 }
 nav ul li {
   display: inline;
@@ -55,19 +64,31 @@ h1 {
   margin: 0;
 }
 
-#div1{
-  display: block;
-  width: 65%;
-  margin: 0 auto
+#div1 {
+    display: inline-block;
+    margin-left: 250px;
+    float:left;
+    width: 65%;
+    padding: 20px;
+    color: #989898;
+    line-height: 1.6em;
 }
 #Section1{
   text-align: left;
   flood-color: #989898;
 }
-#article1{
-  float:left;
-  width:35%;
-  color: #979797;
+
+#article1 {
+    float: left;
+    width: 35%;
+    color: #979797;
+    background: #464646;
+    height:300px;
+}
+
+#article1 h2 {
+    font: 42px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
 }
 #div2{
   display: block;
@@ -91,6 +112,11 @@ h1 {
 #Section2{
   text-align: left;
   flood-color: #989898;
+}
+
+.tag{
+  color: orange;
+  float: right;
 }
 
 

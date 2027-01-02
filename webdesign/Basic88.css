@@ -9,7 +9,7 @@ header {
   margin: 0;
 }
 .headerChild {
-  width: 61%;
+  width: 65%;
   margin: auto;
   overflow: auto;
 }
@@ -51,7 +51,7 @@ h1 {
 
 #div1{
   display: block;
-  width: 61%;
+  width: 65%;
   margin: 0 auto;
 }
 
@@ -73,7 +73,9 @@ h1 {
   display: block;
   float: left;
   margin: 0 50px 0 0;
-  width:30%;
+  width:25%;
+  padding:15px ;
+  text-align: justify;
 }
 
 #section3{
@@ -92,6 +94,10 @@ h1 {
   color:#979797 ;
   width: 50%;
   text-align: justify;
+}
+#section4 h1{
+Font-size: 30px;
+font-style: italic;
 }
 
 #div4 {

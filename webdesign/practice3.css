@@ -1,0 +1,43 @@
+header {
+  color: #0000EE;
+  height: 100px;
+  margin:0;
+  padding: 20px 0 ;
+}
+
+.mainContainer{
+  margin: 0;
+}
+
+#sleeky {
+  width: 65%;
+  margin: auto;
+  overflow: auto;
+}
+
+.titleSection {
+  width: 300px;
+  float: left;
+  padding: 15px 0 0 0;
+}
+
+nav {
+  float: right;
+  display: block;
+  margin:15px 0 0 0;
+  padding: 8px 0;
+ 
+}
+
+nav ul li {
+  display: inline;
+  margin-right: 10px;
+  text-decoration:none;
+}
+
+p {
+  margin: 0;
+}
+h1 {
+  margin: 0;
+}

@@ -78,6 +78,7 @@
 
 .colour{
   color: #979797;
+  display: block;
 }
  .one{
   display: block;
@@ -103,16 +104,18 @@
   width: 65%;
   margin: 0 auto;
   display: block;
+  height: 420px;
 }
 
 #sectionsDiv {
     margin: 0;
     overflow: auto;
+    width: 600px;
+    float: left;
 }
 
 #Section4{
-  text-align: left;
-  width: 60%;   
+  text-align: left;   
   margin: 0;
 }
  .Three{
@@ -133,6 +136,7 @@
   width: 30%;
   float: right;
    color: #979797;
+   height: 415px;
 }
 
 #rightcolumn ul li a{
@@ -159,6 +163,7 @@ border-bottom: 1px solid #555555;
 
 #section5{
 text-align: center;
+padding: 0 0 10px 0;
 }
 
 #floatleft{
